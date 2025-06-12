@@ -1,32 +1,81 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="ar" dir="rtl">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Saad The Legend - Terminal</title>
-    <link rel="stylesheet" href="static/css/styles.css" />
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>0xSaad - مدونتي</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js"></script>
 </head>
-
 <body>
-    <div class="header-box">
-        <p>Welcome to 0xSaad Website</p>
-        <p>مرحبا بك في موقع سعد المالكي</p>
-        <p>This is fake linux terminal , For explore my work, certificates, and interests using the commands below.</p>
-        <p>هذه مجرد شاشة تيرمنال لينكس وهمية , لرؤية الشهادات والأعمال والإهتمامات أضغط على الأمر</p>
+    <div class="container">
+        <header class="site-header">
+            <div class="header-content">
+                <h1 class="site-title">0xSaad</h1>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                        <li><a href="blog.html" class="nav-link">المدونة</a></li>
+                        <li><a href="about.html" class="nav-link">عني</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
 
+        <main>
+            <section class="hero-section">
+                <div class="hero-content">
+                    <h1 class="hero-title">مرحبا في مدونتي - سعد المالكي</h1>
+                    <p class="hero-subtitle">مكان لتدويناتي ومقالاتي العشوائية</p>
+                    <div class="hero-buttons">
+                        <a href="blog.html" class="hero-button primary">تصفح المدونة</a>
+                        <a href="about.html" class="hero-button secondary">تعرف عني أكثر</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="featured-posts">
+                <h2 class="section-title">أحدث التدوينات</h2>
+                <div class="posts-grid" id="featured-posts-grid">
+                </div>
+                <div class="view-all-container">
+                    <a href="blog.html" class="view-all-button">عرض جميع التدوينات <i class="fas fa-arrow-left"></i></a>
+                </div>
+            </section>
+
+            <section class="about-section">
+                <div class="about-content">
+                    <h2 class="section-title">من أنا؟</h2>
+                    <p>سعد - محلل بيانات ومسؤول قواعد بيانات ومطور ويب وبرمجيات , مدمن قيتهب بشكل كبير</p>
+                    <a href="about.html" class="about-button">تعرف على المزيد <i class="fas fa-arrow-left"></i></a>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.pexels.com/photos/5380664/pexels-photo-5380664.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="صورة شخصية">
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="social-icons">
+                <a href="https://github.com/Saad711T" target="_blank" class="social-icon">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/saadalmalki711" target="_blank" class="social-icon">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://instagram.com/creator_sai711" target="_blank" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://twitter.com/0xdonzdev" target="_blank" class="social-icon">
+                    <i class="fab fa-twitter"></i>
+                </a>
+            </div>
+        </footer>
     </div>
 
-    <div class="terminal">
-        <p class="command">saad@legend:~$ ls</p>
-        <p class="output">
-            <a href="work.html" class="command-link">Work</a>
-            <a href="certificates.html" class="command-link">Certificates</a>
-            <a href="interests.html" class="command-link">Interests</a>
-        </p>
-        <p class="command">saad@legend:~$ cd <span class="blink">_</span></p>
-    </div>
+    <script src="js/posts.js"></script>
+    <script src="js/main.js"></script>
 </body>
-
 </html>
