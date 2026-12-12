@@ -1,0 +1,20 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - assets/
+website:
+  title: "محطة سعد"
+  search: false
+lang: ar
+dir: rtl
+format:
+  html:
+    theme: none
+    toc: false
+    anchor-sections: false
+    include-in-header: _font.html
+    include-before-body: _header.html
+    include-after-body: _footer.html
+    css: assets/base.css
+

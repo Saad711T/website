@@ -1,0 +1,65 @@
+---
+pagetitle: أنا سعد المالكي
+css: [assets/blog.css, assets/post.css]
+---
+
+<div class="reading-head"><span class="mono">About Me</span><h1>أنا سعد المالكي</h1><p>محلل بيانات ومسؤول قواعد بيانات وأيضا مهتم بمجال تطوير البرمجيات وبالأخص الBack end</p></div>
+
+<img src="https://avatars.githubusercontent.com/u/75455552?v=4" alt="صورة سعد الشخصية" width="160" height="160">
+
+## نبذة شخصية
+
+مبرمج شغوف منذ عام 2017 , لي عدة مشاريع في تحليل البيانات وتطوير الويب والبرمجيات.
+
+هذي المدونة سأقدم فيها أفضل مالدي إن شاء الله بخصوص المقالات التي تتكلم عن البرمجة والتقنية وعلم البيانات وتطوير الويب.
+
+## المهارات والتقنيات
+
+-   Python (Back end development / Data Analysis / Data Visualization / Automation)
+-   Java (Back end development / OOP project / Software Development)
+-   SQL (Data Analysis / DBA with many RDBMS such as MySQL - PostgreSQL - SQL Server)
+-   HTML - CSS - Javascript
+-   Others: Git, Netlify, Linux, Docker, Jupyter notebook, Excel
+
+## مشاريعي
+
+### LibraryDB
+
+A mobile application built on a big relational database, the app\'s goal is to explore the history of books and authors from the dawn of humanity to the present day. The project is still under development.
+
+### Volx App
+
+Mini social media app 2017-2022
+
+### Stackoverflow 2024 survey analysis
+
+Analyzing stackoverflow 2024 survey with jupyter notebook and python libraries (Pandas-Matplotlib) to show top 10 programming languages used in 2024.
+
+### HospitalDB
+
+HospitalDB is database using for organize and management medical things in hospital.
+
+### SaadOS
+
+Simple Operation System written in C++ language, This project will become Linux distro later.
+
+### Database Connector
+
+Database Connector is software built in python-tkinter to show SQL Databases in your PC.
+
+## الشهادات
+
+-   Google Data Analytics - Google
+-   IBM Data Science
+-   Udacity Data Scientist Nanodegree
+-   IBM Applied Software Engineering Fundamentals Specialization
+-   Meta Database Engineer Certificate
+-   Udacity Programming in Data Science with Python Nanodegree
+
+## CV/Resume
+
+لتحميل ورؤية سيرتي الذاتية :
+
+[CV Download ](assets/THE-CV-Resume.pdf){download=""}
+
+[GitHub](https://github.com/Saad711T) · [LinkedIn](https://linkedin.com/in/saadalmalki711) · [Instagram](https://instagram.com/creator_sai711) · [Twitter](https://twitter.com/0xdonzdev)

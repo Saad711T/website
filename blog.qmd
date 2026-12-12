@@ -1,0 +1,14 @@
+---
+pagetitle: "فهرس التدوينات"
+css: assets/blog.css
+listing:
+  id: entries
+  contents: "posts/*.qmd"
+  sort: "date desc"
+  template: _entries.ejs
+---
+
+<div class="reading-head"><span class="mono">STATION / BLOG</span><h1>فهرس التدوينات<span>.</span></h1><p>كتابات سعد، مرتّبة من الأحدث إلى الأقدم.</p></div>
+
+::: {#entries}
+:::

@@ -1,0 +1,40 @@
+---
+pagetitle: "الرئيسية"
+css: assets/home.css
+---
+
+```{=html}
+<div class="cut" aria-hidden="true"></div>
+<section class="panel opening"><div class="hero">
+<div class="hero-copy">
+<div class="kicker"><i></i><span dir="ltr">PERSONAL SITE / 0xSaad</span></div>
+<h1 dir="ltr">Saad<br><em>Station<span>.</span></em></h1>
+<p class="intro">مساحة أجمع فيها ما كتبته على تويتر عن البرمجة، وعلم البيانات، وما بينهما.</p>
+<a class="down" href="#journal"><span>↓</span> استكشف التدوينات</a>
+</div>
+<figure class="scene"><div class="stage"><div class="scope" aria-hidden="true"></div><img id="machine" src="assets/station.webp" width="662" height="480" alt="حاسوب قديم بشاشة فوسفورية وسط حديقة مصغّرة من مكعبات العشب"></div><figcaption dir="ltr"><b>FIG. 01</b> / STATION TERMINAL</figcaption></figure>
+</div></section>
+<div class="cut" id="journal"></div>
+<section class="panel film" aria-labelledby="film-title">
+  <video class="film-reel" data-src="assets/video.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+  <div class="film-copy"><h2 id="film-title">دفتر التدوينات<span>.</span></h2>
+  <a class="film-enter" href="blog.html">الدخول للمدونة <b aria-hidden="true">←</b></a></div>
+  <button class="playback" type="button" hidden>إيقاف الفيديو</button>
+</section>
+<div class="cut" id="contact"></div>
+<section class="panel gallery" aria-labelledby="contact-title">
+  <div class="gallery-inner">
+    <h2 id="contact-title">على الطرف الآخر<span>.</span></h2>
+    <div class="social-orbit">
+      <a class="social-link" href="https://github.com/Saad711T" aria-label="قيتهب، Saad711T">
+        <img src="assets/github.svg" width="112" height="112" alt=""><span dir="ltr">Saad711T ↗</span>
+      </a>
+      <a class="social-link" href="https://x.com/0xdonzdev" aria-label="إكس، 0xdonzdev">
+        <img src="assets/x.svg" width="112" height="112" alt=""><span dir="ltr">@0xdonzdev ↗</span>
+      </a>
+    </div>
+  </div>
+</section>
+<div class="cut" id="colophon"></div>
+<script defer src="assets/motion.js"></script>
+```

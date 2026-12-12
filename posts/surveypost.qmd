@@ -1,0 +1,126 @@
+---
+title: "Exploring the 2017 Stack Overflow Survey: Top Languages and Developer Salaries"
+date: 2025-01-10
+date-format: YYYY-MM-DD
+css: [../assets/blog.css, ../assets/post.css]
+---
+
+::: {dir="ltr" lang="en"}
+## Exploring the 2017 Stack Overflow Survey: Top Languages and Developer Salaries
+
+![Stack Overflow Survey 2017](https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fpm7jthjy365twkhp2rfv.png)
+
+### Introduction
+
+In today\'s blog, we\'ll dive into the 2017 Stack Overflow Developer Survey, a treasure trove of insights about developers worldwide. We\'ll analyze five key aspects:
+
+-   The most popular programming languages.
+-   Distribution of Programming Hobbies.
+-   Average developers salaries across countries.
+-   Relationship between hobbies and salaries.
+-   Average developers salaries by country.
+
+This analysis highlights trends in the developer community and provides actionable insights for aspiring developers, hiring managers, and tech enthusiasts.
+
+### Key Questions
+
+To guide our analysis, we addressed three important questions:
+
+-   Which programming languages are the most popular?
+-   How do developer salaries compare across different countries?
+-   How much average salaries of developer in different countries?
+
+### Methodology
+
+The analysis was performed using Python, leveraging the following steps:
+
+-   **Data Loading:** We loaded the survey data from the publicly available CSV file. We used pandas to load the survey data from the CSV file.
+-   **Data Cleaning:** We removed missing values and focused on the relevant columns for our questions.
+-   **Analysis:** Insights were extracted by grouping and counting responses, calculating averages, and visualizing data with the help of pandas.
+-   **Visualization:** Bar charts were created to present the findings using matplotlib.
+
+*Following CRISP - DM:*
+
+-   Business Understanding
+-   Data Understanding
+-   Data Preparation
+-   Modeling
+-   Evaluation
+-   Deployment
+
+### Findings
+
+#### 1. Most Popular Programming Languages
+
+By analyzing the ProgramHobby column, we identified the top programming languages developers used in 2017.
+
+**Top 5 Languages:**
+
+1.  SQL
+2.  JavaScript
+3.  Python
+4.  PHP
+5.  Java
+
+![Stack Overflow Survey 2017](https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fuvoiqp0ikvwgz9nmi5uy.png)
+
+This menu shows that SQL remains the leader, reflecting its dominance in Programming Languages.
+
+#### 2. Distribution of Programming Hobbies
+
+Programming isn\'t just a profession for many developers --- it\'s also a passion. The 2017 Stack Overflow Developer Survey revealed some fascinating insights about how developers engage with programming as a hobby:
+
+-   **Yes, I program as a hobby:** The majority of respondents (over 6,000 developers) stated that programming is a hobby they enjoy outside of work.
+-   **Yes, both:** A significant number of developers combine programming as a hobby with contributing to open source projects.
+-   **No:** A smaller group of respondents indicated that they do not program as a hobby.
+-   **Yes, I contribute to open source projects:** Some developers primarily focus on open source contributions, showcasing their commitment to community-driven initiatives.
+
+![](https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Faimv7a44lc1wzyuurq9b.png)
+
+The chart above demonstrates the distribution of responses, highlighting that a significant portion of developers are intrinsically motivated to code, even outside their professional commitments.
+
+#### 3. Developer Salaries Across Countries
+
+We examined the Salary column to determine average salaries for developers globally.
+
+**Top 5 Countries by Average Salary (USD):**
+
+1.  United States (including Virgin Islands and U.S. territories): \$175,000+
+2.  Bermuda: \$150,000+
+3.  Uganda: \$120,000+
+4.  Kuwait: \$115,000+
+5.  Anguilla: \$100,000+
+
+![Stack Overflow Survey 2017](https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fd1ety47i242850yf2fnn.png)
+
+This data provides valuable insights for developers seeking opportunities in high-paying regions.
+
+#### 4. Relationship Between Hobbies and Salaries
+
+Does programming as a hobby or contributing to open source projects impact developer salaries? Based on the data from the 2017 Stack Overflow Developer Survey, we can uncover some interesting insights.
+
+![Stack Overflow Survey 2017](https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fcprpsucqu1jpeiwwg0e5.png)
+
+**Key Observations:**
+
+-   **United States:** Developers who both program as a hobby and contribute to open source projects report the highest salaries, with an average of \$130,000.
+-   **United Kingdom:** Developers engaging in programming as both a hobby and open source contributions earn higher salaries than those who only program as a hobby.
+
+#### 5. Average Developer Salaries by Country
+
+In the picture, we have visualization about average salaries for developers by country.
+
+![Stack Overflow Survey 2017](https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F08ce4a6s9b7auwi0coep.png)
+
+### Conclusion
+
+The 2017 Stack Overflow Developer Survey provides an invaluable glimpse into the developer community. Whether you\'re exploring the most in-demand programming languages or considering where to work, these insights can help you make informed decisions.
+
+If you\'re interested in the full analysis or the code used, check out the [GitHub repository](https://github.com/Saad711T/Udacity-IntroductionToDataScience){target="_blank"}.
+
+### Call to Action
+
+Have thoughts about these findings? Share your comments below or contribute to the discussion on GitHub.
+:::
+
+[← العودة إلى فهرس التدوينات](../blog.qmd)

@@ -1,0 +1,74 @@
+---
+title: "Data Science Concepts"
+date: 2025-06-30
+date-format: YYYY-MM-DD
+css: [../assets/blog.css, ../assets/post.css]
+---
+
+::: {dir="ltr" lang="en"}
+## Useful Courses
+
+-   [IBM Data Science](https://www.coursera.org/professional-certificates/ibm-data-science){target="_blank"}
+-   [Google Data Analytics](https://www.coursera.org/professional-certificates/google-data-analytics){target="_blank"}
+
+## Data Science
+
+The process of using data to understand different things.
+
+## Data Analytics
+
+Study and planning of data and understand it.
+
+Data science combines with: Math & Statistics, Databases, Programming and Development, Machine Learning, Data Analytics, Scientific Computing, Clouds.
+
+## Data Science Languages/Tools
+
+-   Python
+-   R
+-   SQL
+-   Julia
+-   Scala
+
+### Popular Libraries
+
+-   Pandas
+-   NumPy
+-   Scikit-learn
+-   TensorFlow
+-   Matplotlib
+
+### Data Science Tools
+
+-   Jupyter Notebook
+-   RStudio
+-   Apache Zeppelin
+-   Power BI
+-   Tableau
+
+## Data Science Methodology
+
+**Methodology:** A system of methods, and guidelines for decision-making during scientific process.
+
+### Stages of Data Life Cycle
+
+1.  **Plan:** Decide what kind of data is needed.
+2.  **Capture:** Collect or bring in data from a variety of sources.
+3.  **Manage:** Care and maintain the data.
+4.  **Analyze:** Use the data to solve problems, and make decisions.
+5.  **Archive:** Keep relevant data stored for long-term and future.
+6.  **Destroy:** Remove data from storage and delete any shared copies.
+
+## Useful Subjects to Explore
+
+-   **Machine Learning:** Make computers learn from data and make decisions. ML is a field of AI. The main method is \"Neural networks - nodes related to each other\".
+-   **Deep Learning**
+-   **Data Analytics** (SQL, Excel, Python)
+-   **Statistics**
+-   **Data Visualization** (Matplotlib, Seaborn, Pyplot, Plotly, Folium)
+
+![Neural Network Architecture](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20230602113310/Neural-Networks-Architecture.png)
+
+### [Check out the Beta Blog on my container website](https://0xsaadcontainer.netlify.app/blogs/datasciencetopics.html)
+:::
+
+[← العودة إلى فهرس التدوينات](../blog.qmd)

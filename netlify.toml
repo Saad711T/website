@@ -1,0 +1,14 @@
+[build]
+  publish = "_site"
+  command = '''
+    set -eu
+    install_dir="$(mktemp -d)"
+    trap 'rm -rf "$install_dir"' EXIT
+    version=1.8.26
+    package="quarto-${version}-linux-$(dpkg --print-architecture).deb"
+    curl --fail --location --silent --show-error --retry 3 \
+      "https://github.com/quarto-dev/quarto-cli/releases/download/v${version}/${package}" \
+      --output "$install_dir/quarto.deb"
+    dpkg-deb --extract "$install_dir/quarto.deb" "$install_dir"
+    "$install_dir/opt/quarto/bin/quarto" render
+  '''
