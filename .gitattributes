@@ -1,0 +1,14 @@
+*.qmd linguist-language=R
+mysite/* linguist-generated
+
+*.qmd linguist-detectable=true
+*.qmd linguist-language=r
+*.qmd text
+
+* text=auto
+
+*.js linguist-detectable=true
+*.js linguist-language=javascript
+
+*.css linguist-detectable=true
+*.css linguist-language=css
