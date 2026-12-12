@@ -59,6 +59,12 @@ main { display: contents; }
   display: block; font: inherit; font-weight: 800; font-size: clamp(32px,14vw,225px);
   line-height: 1.2; letter-spacing: -.045em; white-space: nowrap; color: #e4eedc;
 }
+
+.glass-brand {
+  text-align: center;
+}
+
+
 @supports (-webkit-text-stroke: 1px currentColor) {
   .sitefoot .glass-brand {
     color: transparent; -webkit-text-stroke: 1px #e8f2dacc;
